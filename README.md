@@ -49,7 +49,7 @@ pIC<sub>50</sub> = 9 - log<sub>10</sub> (IC<sub>50</sub> in nM)
 Higher pIC50 values indicate greater measured potency.
 
 
-##Requirements
+## Requirements
 
 **Software**
 - Python 3.x
@@ -100,7 +100,8 @@ The six highest-similarity non-identical compounds were:
 Similarity distribution
 
 The dashed line represents the selected similarity threshold of 0.70. This is the threshold used in this analysis, not a universal definition of chemical similarity.
-4. Random Forest QSAR Modelling
+
+**4. Random Forest QSAR Modelling**
 Morgan fingerprints were used as molecular input features, and pIC50 values were used as the regression target.
 - Algorithm: Random Forest Regressor
 - Number of trees: 300
@@ -111,7 +112,8 @@ The reported test-set performance was:
 - RMSE: 0.77 pIC50 units
 
 The dashed diagonal represents perfect agreement between measured and predicted pIC50 values. Five-fold cross-validation was also performed on the training data. A separate model configuration with 400 trees and random state 7 was used in the subsequent shortlist-ranking stage.
-5. EGFR Molecular Docking
+
+**5. EGFR Molecular Docking**
 The EGFR structure was obtained from the RCSB Protein Data Bank:
 - PDB ID: 1M17
 - Protein chain: A

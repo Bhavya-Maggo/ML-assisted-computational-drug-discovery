@@ -88,7 +88,8 @@ The dashed lines indicate the molecular-weight and LogP thresholds used in the w
 Gefitinib was used as the reference molecule. Morgan fingerprints were generated using radius 2 and a fingerprint size of 2048 bits. Tanimoto similarity was calculated between gefitinib and the filtered EGFR compound set.
 The six highest-similarity non-identical compounds were:
 
-|  **ChEMBL ID**	 |  **Tanimoto similarity**    |
+|  ChEMBL ID       |     Tanimoto similarity     |
+|------------------|-----------------------------|
 |CHEMBL14699	     |       0.92                  |
 |CHEMBL299672	     |       0.86                  |
 |CHEMBL4448162     |       0.86                  |

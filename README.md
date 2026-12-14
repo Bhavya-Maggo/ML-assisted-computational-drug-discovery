@@ -80,6 +80,7 @@ RDKit was used to calculate:
 Compounds were classified as passing the implemented Rule of Five filter when they had no more than one violation. PAINS alerts were also evaluated. The filtered dataset was saved as *egfr_druglike.csv.*
 
 ![egfr_druglike.csv](results/egfr_druglike.csv)
+![physiochemical_property.png](results/physiochemical_property.png)
 
 The dashed lines indicate the molecular-weight and LogP thresholds used in the workflow. Blue and red points represent compounds classified as passing and failing the implemented Rule of Five filter, respectively.
 

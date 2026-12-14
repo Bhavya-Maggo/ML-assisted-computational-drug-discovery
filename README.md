@@ -32,7 +32,7 @@ ML-assisted-computational-drug-discovery/
 ```
 
 
-**Dataset**
+## Dataset
 Source: ChEMBL database  
 Target: Epidermal Growth Factor Receptor (EGFR)   
 Target ChEMBL ID: CHEMBL203       
@@ -45,27 +45,27 @@ Protein structure: PDB ID 1M17
 Bioactivity records were retrieved using chembl_webresource_client. Records containing molecule ChEMBL IDs, canonical SMILES, and standard IC50 values were retained.
 
 IC50 values were converted into pIC50 using:   
-pIC<sub>50</sub> = 9 - log<sub>10</sub> (IC<sub>50</sub> in nM)
+pIC<sub>50</sub> = 9 - log<sub>10</sub> (IC<sub>50</sub> in nM)     
 Higher pIC50 values indicate greater measured potency.
 
 
-**Requirements**
+##Requirements
 
-*Software*
+**Software**
 - Python 3.x
 - Jupyter Notebook or Google Colab
 
-*Python packages*
+**Python packages**
 ```
 !pip install chembl_webresource_client rdkit pandas numpy matplotlib scikit-learn
-
 ```
-*Molecular docking tools*
+
+**Molecular docking tools**
 - Smina
 - Open Babel
 
 
-**Analysis Workflow**
+## Analysis Workflow
 
 **1. ChEMBL Data Retrieval and Preprocessing**
 EGFR bioactivity records were retrieved from ChEMBL using target ID CHEMBL203. The workflow retained records with IC50 values reported in nM, an exact standard relation (=), and an available canonical SMILES.

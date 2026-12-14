@@ -33,18 +33,18 @@ ML-assisted-computational-drug-discovery/
 
 
 **Dataset**
-Source: ChEMBL database
-Target: Epidermal Growth Factor Receptor (EGFR)
-Target ChEMBL ID: CHEMBL203
-Activity type: IC50
-Activity relation: =
-Activity units: nM
-Reference compound: Gefitinib
+Source: ChEMBL database  
+Target: Epidermal Growth Factor Receptor (EGFR)   
+Target ChEMBL ID: CHEMBL203       
+Activity type: IC50        
+Activity relation: =        
+Activity units: nM       
+Reference compound: Gefitinib       
 Protein structure: PDB ID 1M17
 
 Bioactivity records were retrieved using chembl_webresource_client. Records containing molecule ChEMBL IDs, canonical SMILES, and standard IC50 values were retained.
 
-IC50 values were converted into pIC50 using:
+IC50 values were converted into pIC50 using:   
 pIC<sub>50</sub> = 9 - log<sub>10</sub> (IC<sub>50</sub> in nM)
 Higher pIC50 values indicate greater measured potency.
 

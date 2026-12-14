@@ -45,9 +45,7 @@ The dataset is cleaned by removing missing or non-positive IC50 values. When mul
 
 Potency is converted into pIC50:
 
-[
-pIC_{50}=9-\log_{10}(IC_{50}\text{ in nM})
-]
+pIC<sub >50</sub> = 9 – log<sub>10</sub>(IC<sub>50</sub> in nm)
 A higher pIC50 value indicates greater potency.
 The resulting dataset is saved as egfr_chembl.csv.
 

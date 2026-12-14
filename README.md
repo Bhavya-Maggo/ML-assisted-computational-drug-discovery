@@ -45,9 +45,8 @@ The dataset is cleaned by removing missing or non-positive IC50 values. When mul
 
 Potency is converted into pIC50:
 
-pIC<sub >50</sub> = 9 – log<sub>10</sub>(IC<sub>50</sub> in nm)
+pIC<sub >50</sub> = 9 – log<sub>10</sub>(IC<sub>50</sub> in nm) 
 A higher pIC50 value indicates greater potency.
-The resulting dataset is saved as egfr_chembl.csv.
 
 **2. Drug-Likeness Evaluation and Filtering**
 RDKit is used to calculate physicochemical properties for each compound:
@@ -58,12 +57,12 @@ RDKit is used to calculate physicochemical properties for each compound:
 - Hydrogen bond acceptors (HBA)
 Compounds are evaluated using Lipinski's Rule of Five:
 
-**Property**                                                      **Threshold**
-
-Molecular weight                                                    ≤ 500
-LogP                                                                ≤ 5
-H-bond donors                                                       ≤ 5
-H-bond acceptors                                                    ≤ 10
+|           Property       |      Threshold        |
+| ------------------------ | ----------------      | 
+| Molecular weight         | ≤ 500
+| LogP                     | ≤ 5
+| H-bond donors            | ≤ 5
+| H-bond acceptors         | ≤ 10
 
 A compound is considered to pass the implemented filter if it has no more than one Rule of Five violation.
   The dataset is then screened using RDKit's PAINS (Pan-Assay INterference compoundS) filter to identify potentially problematic structural patterns.

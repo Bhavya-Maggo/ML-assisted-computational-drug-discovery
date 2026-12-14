@@ -97,11 +97,9 @@ The six highest-similarity non-identical compounds were:
 |CHEMBL4858176     |       0.82                  |
 |CHEMBL4586581     |       0.81                  |
 
+![egfr_compound_similarity.png](results/egfr_compound_similarity.png)
 
-
-Similarity distribution
-
-The dashed line represents the selected similarity threshold of 0.70. This is the threshold used in this analysis, not a universal definition of chemical similarity.
+The dashed line represents the selected similarity threshold of 0.70. 34 compounds are >= 0.70 similar.
 
 **4. Random Forest QSAR Modelling**
 Morgan fingerprints were used as molecular input features, and pIC50 values were used as the regression target.

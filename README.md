@@ -31,14 +31,22 @@ ML-assisted-computational-drug-discovery/
 │
 ├── README.md
 ├── analysis.ipynb    
-├── ache_chembl.csv
-├── ache_druglike.csv
 ├── results
 │   ├── potency_distribution.png                     
 │   ├── pass_vs_fail_lipinski.png
 │   ├── nearest_neighbors.png
 │   ├── similarity_serach_with_another.png
-│   ├── predicted_vs_measured_pic50.png 
+│   ├── predicted_vs_measured_pic50.png
+│   ├── ache_druglike.csv
+│   ├── ache_chembl.csv
+│   ├── 4EY7.pdb
+│   ├── CHEMBL*.pdbqt
+│   ├── donepezil.pdbqt
+│   ├── donepezil_docked.pdbqt
+│   ├── receptor.pdb
+│   ├── receptor.pdbqt
+│   ├── refligand.pdb
+│   ├── refligand.pdbqt
 
 ```
 
